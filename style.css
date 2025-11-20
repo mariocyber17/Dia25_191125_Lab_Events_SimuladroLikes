@@ -1,0 +1,64 @@
+body {
+     font-family: Arial, sans-serif;
+     padding: 20px; 
+     background:#f7f3f8;
+}
+.container { 
+    max-width: 500px;
+     margin: 0 auto;
+}
+h1{
+    background-color: blue;
+    margin-bottom: 10px;
+    text-align: center;
+}
+form {
+     background: rgb(4, 151, 21);
+     padding: 20px; 
+     border-radius: 8px; 
+     box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+ }
+input, textarea, button { 
+    display:block; 
+    width:95%; 
+    margin:10px 0;
+    padding:8px;
+    border-radius: 6px;
+}
+#feed {
+    margin-top: 20px; 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit,minmax(240px,1fr)); 
+    gap: 16px; 
+}
+.card {
+    background: white; 
+    border-radius:8px; 
+    overflow: hidden; 
+    box-shadow:0 2px 6px rgba(0,0,0,0.08); 
+}
+.card img { 
+    width: 100%;
+        display: block;
+        object-fit: contain;
+        height: auto;
+        max-height: 300px;
+        background: #eee;
+    }
+.card .body { 
+    padding:10px; 
+}
+.like-btn { 
+    display:inline-flex; 
+    align-items:center; 
+    gap:8px; 
+    padding:8px; 
+    border-radius:6px; 
+    border:1px solid #e0e0e0; 
+    cursor:pointer; 
+    user-select:none; 
+}
+.like-btn.active { 
+    color: #c62828; 
+    border-color: #c62828; 
+}
